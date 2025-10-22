@@ -1,0 +1,8 @@
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\obj\Debug\T2_MatrículaAlumnos.csproj.AssemblyReference.cache
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\obj\Debug\T2_MatrículaAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\bin\Debug\T2_MatrículaAlumnos.exe.config
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\bin\Debug\T2_MatrículaAlumnos.exe
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\bin\Debug\T2_MatrículaAlumnos.pdb
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\obj\Debug\T2_MatrículaAlumnos.exe
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\obj\Debug\T2_MatrículaAlumnos.pdb
+C:\Users\UCLAB518\Documents\T2_MatrículaAlumnos\T2_MatrículaAlumnos\obj\Debug\T2_MatrículaAlumnos.exe.config
